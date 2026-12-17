@@ -1,0 +1,34 @@
+
+# --- системный мусор ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# --- временные файлы Word, Excel, PowerPoint ---
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
+*.bak
+
+# --- редакторы и IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- прочее ---
+*.log
+
+# --- по желанию ---
+# Если печатные версии должны лежать только в релизах, а не в репозитории,
+# снять решётку со строки ниже:
+# docs/*.docx
+# docs/*.xlsx

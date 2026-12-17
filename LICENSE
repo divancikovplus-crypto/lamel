@@ -1,0 +1,47 @@
+﻿# ПЕРЕИМЕНОВАТЬ В: LICENSE   (без расширения) — корень репозитория, английский текст лицензии, основной
+# Lamel Open Language License, version 1.0
+# Copyright (c) 2026 Vladislav A. Kolesnikov and Lamel contributors.
+# Свободное использование языка; единственное условие — указание первоначального
+# автора при публикации собственной редакции правил или словаря. Произведения,
+# написанные на языке, производными не являются. Ядро языка неизменяемо.
+
+LAMEL OPEN LANGUAGE LICENSE, VERSION 1.0
+
+Copyright (c) 2026 Vladislav A. Kolesnikov and Lamel contributors.
+
+1. FREE USE. The Lamel language — its rules, grammar, dictionaries, reverse
+   dictionary and examples — may be used freely: to write and speak in it, to
+   publish, to translate, to include it in your own works, including commercial
+   ones, without permission and without attribution.
+
+2. FREE EXTENSION. The rules and the dictionaries may be copied, modified,
+   extended and redistributed, including in modified form and commercially.
+   New roots, new words, new layers and new texts are extensions and are always
+   permitted.
+
+3. THE CORE IS IMMUTABLE. The core is the twelve points of section 20, article 1
+   of the rules: graphics and phonetics; the closed dh- list; slots and formants;
+   formant groups and rule 30; one root — one field (rule 28); no cases; no
+   copula in the present, vil for tense (rule 50); plural -en, collective -or;
+   registers and rule 19; the markers -in and -al; the phrase-length rule (51);
+   and the stop-list of morphemes. An edition that changes the core is not an
+   extension of Lamel: it is a new language. Such an edition must state the
+   original author and the year of first publication, and may not be presented
+   as Lamel.
+
+4. ATTRIBUTION FOR EDITIONS. If you publish a modified or extended edition of
+   the rules or of the dictionaries — that is, a new version of the language as
+   a system — you must state the original author of the language and the year of
+   first publication. You may add your own name next to it as an editor or
+   contributor if you wish.
+
+5. WORKS ARE NOT DERIVATIVE. Works written in the language (books, dialogues,
+   songs, translations, games, scripts) are not derivative works of the rules or
+   of the dictionaries. Condition 4 does not apply to them, and naming the author
+   of the language in them is not required.
+
+6. NAME. The name "Lamel" may be used freely to say that a text is written in
+   this language. A modified edition may not be presented as the official Lamel.
+
+7. CONTRIBUTIONS. Contributions (edits, new words, translations, tools) are
+   accepted under these same terms. No warranty is given.
